@@ -28,6 +28,8 @@ export const MEETUP_GROUPS = [
   'gdgbrno',
   'databricks-brno-user-group',
   'cybersecurityplatform-cz',
+  'asociace-ux',
+  'smitio-online-coffee-knowledge-sharing-group',
 ];
 
 const Event = z.object({
