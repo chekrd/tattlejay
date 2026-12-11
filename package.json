@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.11",
-    "hono": "^4.13.23",
+    "hono": "^5.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "zod": "^4.6.7"
@@ -30,9 +30,9 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "babel-plugin-react-compiler": "^1.0.0",
-    "oxlint": "^1.96.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   }
 }
