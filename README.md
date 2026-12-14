@@ -35,5 +35,16 @@ pnpm start        # http://127.0.0.1:7440
 pnpm check        # types, lint, tests
 ```
 
+To run it in the background without a terminal, register it with launchd once. It does not start at login; start and
+stop it yourself, from these scripts or from a menu bar item that calls `launchctl` on the `dev.tattlejay` label.
+
+```sh
+pnpm service:install     # builds the web app and registers dev.tattlejay, stopped
+pnpm service:start       # also :stop, :restart, :status, :uninstall
+```
+
+The service runs this checkout with the Node and `PATH` of the shell that installed it, and logs to `server.log` in
+the data directory. Run `pnpm build` and `pnpm service:restart` after pulling.
+
 `TATTLEJAY_DATA_DIR` and `TATTLEJAY_PORT` change where the database lives (default
 `~/Library/Application Support/tattlejay`) and the port.
